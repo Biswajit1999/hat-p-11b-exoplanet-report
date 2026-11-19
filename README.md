@@ -21,6 +21,12 @@ presenting the two as the same thing.
 
 **[Open the full report](https://biswajit1999.github.io/hat-p-11b-exoplanet-report/)** — the live GitHub Pages version. You can also open `index.html` locally in a browser, or serve it with `python -m http.server` from this directory.
 
+## Research evidence and downloads
+
+[Open the evidence browser](https://biswajit1999.github.io/hat-p-11b-exoplanet-report/evidence.html) for 10 selected files, including [`sensitivity_summary.csv`](figures/sensitivity_summary.csv). Each file has a download link and SHA-256 digest.
+
+Rebuild the inventory and browser with `python scripts/evidence_catalog.py` and `python scripts/render_evidence_page.py`.
+
 ## September 2026 sensitivity audit
 
 The repository's original 0.827% +/- 0.064% mean-comparison result is one
