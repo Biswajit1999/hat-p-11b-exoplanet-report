@@ -1,0 +1,279 @@
+{
+  "schema": 1,
+  "project": "HAT-P-11b — Exoplanet Atmosphere Report",
+  "repository": "https://github.com/Biswajit1999/hat-p-11b-exoplanet-report",
+  "files": [
+    {
+      "label": "Data source notes",
+      "path": "data/SOURCE.md",
+      "role": "Data and provenance",
+      "bytes": 3029,
+      "sha256": "8a7211e546328b1c53809bfd01f85f45ffa9c358cf91d16cce46c615045f2d20",
+      "hash_basis": "LF-normalised text",
+      "format": "MD"
+    },
+    {
+      "label": "Helium 10830 line profile",
+      "path": "data/helium_10830_line_profile.txt",
+      "role": "Data and provenance",
+      "bytes": 9920,
+      "sha256": "6aabf704ffecf292e7827057629d306af69ca94448dc0e4905def01a03df1e7b",
+      "hash_basis": "LF-normalised text",
+      "format": "TXT"
+    },
+    {
+      "label": "Helium absorption lightcurve",
+      "path": "data/helium_absorption_lightcurve.txt",
+      "role": "Data and provenance",
+      "bytes": 1122,
+      "sha256": "955e517260e14457cfa83378b1c3a7687c7a5478aeb4c932e8d2ae0f1a621ab3",
+      "hash_basis": "LF-normalised text",
+      "format": "TXT"
+    },
+    {
+      "label": "Zenodo manifest",
+      "path": "data/zenodo_manifest.csv",
+      "role": "Data and provenance",
+      "bytes": 667,
+      "sha256": "58dbb8574965b21a28bf139dad9efd56f1186813ad50825aa08848f941e99673",
+      "hash_basis": "LF-normalised text",
+      "format": "CSV",
+      "rows": 2,
+      "columns": 8,
+      "headers": [
+        "record_doi",
+        "archive_name",
+        "archive_md5",
+        "archive_entry",
+        "local_path",
+        "archive_size_bytes",
+        "archive_md5_member"
+      ],
+      "preview": [
+        [
+          "10.5281/zenodo.1473463",
+          "Science_Allart_HAT-P-11b.zip",
+          "73e950dc65e278088fc8bc24fd644a50",
+          "Science_Allart_HAT-P-11b/Files/Fig2/Fig_2a.txt",
+          "data/helium_10830_line_profile.txt",
+          "9920",
+          "9bea0b2914e569ab5db7980c84813462"
+        ],
+        [
+          "10.5281/zenodo.1473463",
+          "Science_Allart_HAT-P-11b.zip",
+          "73e950dc65e278088fc8bc24fd644a50",
+          "Science_Allart_HAT-P-11b/Files/Fig2/Fig_2b_mean.txt",
+          "data/helium_absorption_lightcurve.txt",
+          "1122",
+          "9cb23468d85408538b2aa21a7c96e8c9"
+        ]
+      ]
+    },
+    {
+      "label": "Sensitivity summary",
+      "path": "figures/sensitivity_summary.csv",
+      "role": "Tables and numerical results",
+      "bytes": 623,
+      "sha256": "d9b348183b9fd6ca35b7a457e83f19f54a713ff08a5ee2365bc50218e33ed221",
+      "hash_basis": "LF-normalised text",
+      "format": "CSV",
+      "rows": 9,
+      "columns": 3,
+      "headers": [
+        "quantity",
+        "value",
+        "interpretation"
+      ],
+      "preview": [
+        [
+          "predeclared_designs",
+          "74",
+          "all valid phase-window/weight/baseline combinations"
+        ],
+        [
+          "depth_min_percent",
+          "0.5109005357416652",
+          "estimator-choice envelope"
+        ],
+        [
+          "depth_median_percent",
+          "0.8408828369749877",
+          "not a retrieval"
+        ],
+        [
+          "depth_max_percent",
+          "1.1597569868666557",
+          "estimator-choice envelope"
+        ]
+      ]
+    },
+    {
+      "label": "Summary statistics",
+      "path": "figures/summary_statistics.csv",
+      "role": "Tables and numerical results",
+      "bytes": 444,
+      "sha256": "1ce38a9862b5ce8503c36ed8955c9a35f85d2f1f5773b49aa304daf53f3eda65",
+      "hash_basis": "LF-normalised text",
+      "format": "CSV",
+      "rows": 7,
+      "columns": 3,
+      "headers": [
+        "quantity",
+        "value",
+        "unit"
+      ],
+      "preview": [
+        [
+          "n_in_transit_points",
+          "8",
+          "count"
+        ],
+        [
+          "n_out_of_transit_points",
+          "10",
+          "count"
+        ],
+        [
+          "out_of_transit_flux",
+          "1.00000 +/- 0.00047",
+          "normalized"
+        ],
+        [
+          "in_transit_flux",
+          "0.99173 +/- 0.00043",
+          "normalized"
+        ]
+      ]
+    },
+    {
+      "label": "Phase point jackknife",
+      "path": "figures/phase_point_jackknife.csv",
+      "role": "Tables and numerical results",
+      "bytes": 1355,
+      "sha256": "a9fe45a2b1aefde10204ee664d83e53d2e3224446c9993cee2eec59ddbf5820e",
+      "hash_basis": "LF-normalised text",
+      "format": "CSV",
+      "rows": 16,
+      "columns": 6,
+      "headers": [
+        "omitted_index",
+        "omitted_phase",
+        "omitted_group",
+        "depth_percent",
+        "formal_error_percent",
+        "formal_snr"
+      ],
+      "preview": [
+        [
+          "0",
+          "-0.041946389761",
+          "out",
+          "0.8259590848444631",
+          "0.07193591240922127",
+          "11.481874034568937"
+        ],
+        [
+          "1",
+          "-0.038316831683",
+          "out",
+          "0.8482843775759252",
+          "0.07396918357319296",
+          "11.468078145496126"
+        ],
+        [
+          "2",
+          "-0.033651291958",
+          "out",
+          "0.8479006285590951",
+          "0.07347314328744853",
+          "11.540279762386898"
+        ],
+        [
+          "3",
+          "-0.029250181116",
+          "out",
+          "0.8189249267485543",
+          "0.07328261713231288",
+          "11.17488647096177"
+        ]
+      ]
+    },
+    {
+      "label": "Phase window multiverse",
+      "path": "figures/phase_window_multiverse.csv",
+      "role": "Tables and numerical results",
+      "bytes": 6823,
+      "sha256": "92aabc4c76e4f453d146c2c5075ead148675f46133b5568cad83af33bd15de15",
+      "hash_basis": "LF-normalised text",
+      "format": "CSV",
+      "rows": 74,
+      "columns": 9,
+      "headers": [
+        "in_transit_half_width_phase",
+        "out_of_transit_minimum_abs_phase",
+        "weighting",
+        "baseline_side",
+        "n_in",
+        "n_out",
+        "depth_percent"
+      ],
+      "preview": [
+        [
+          "0.012",
+          "0.024",
+          "inverse_variance",
+          "both",
+          "6",
+          "8",
+          "0.9969985572629958"
+        ],
+        [
+          "0.012",
+          "0.024",
+          "inverse_variance",
+          "pre",
+          "6",
+          "5",
+          "1.013144791157694"
+        ],
+        [
+          "0.012",
+          "0.024",
+          "inverse_variance",
+          "post",
+          "6",
+          "3",
+          "0.9572067819716756"
+        ],
+        [
+          "0.012",
+          "0.024",
+          "uniform",
+          "both",
+          "6",
+          "8",
+          "1.063908585179174"
+        ]
+      ]
+    },
+    {
+      "label": "Hatp11b sensitivity audit",
+      "path": "figures/hatp11b_sensitivity_audit.png",
+      "role": "Figures",
+      "bytes": 138314,
+      "sha256": "6bdfe23a7f2860e933f37c9b6b5f1af3dbb41cb28a8be8bcffb75808d235ea00",
+      "hash_basis": "exact bytes",
+      "format": "PNG"
+    },
+    {
+      "label": "Hatp11b helium escape",
+      "path": "figures/hatp11b_helium_escape.png",
+      "role": "Figures",
+      "bytes": 222757,
+      "sha256": "7840ddd1c6f1f3f8e70b900b979030408940915d3a9ce77a4976a2140cb1facd",
+      "hash_basis": "exact bytes",
+      "format": "PNG"
+    }
+  ]
+}

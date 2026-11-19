@@ -1,0 +1,56 @@
+{
+  "project": "HAT-P-11b — Exoplanet Atmosphere Report",
+  "repository": "https://github.com/Biswajit1999/hat-p-11b-exoplanet-report",
+  "files": [
+    {
+      "label": "Data source notes",
+      "path": "data/SOURCE.md",
+      "role": "Data and provenance"
+    },
+    {
+      "label": "Helium 10830 line profile",
+      "path": "data/helium_10830_line_profile.txt",
+      "role": "Data and provenance"
+    },
+    {
+      "label": "Helium absorption lightcurve",
+      "path": "data/helium_absorption_lightcurve.txt",
+      "role": "Data and provenance"
+    },
+    {
+      "label": "Zenodo manifest",
+      "path": "data/zenodo_manifest.csv",
+      "role": "Data and provenance"
+    },
+    {
+      "label": "Sensitivity summary",
+      "path": "figures/sensitivity_summary.csv",
+      "role": "Tables and numerical results"
+    },
+    {
+      "label": "Summary statistics",
+      "path": "figures/summary_statistics.csv",
+      "role": "Tables and numerical results"
+    },
+    {
+      "label": "Phase point jackknife",
+      "path": "figures/phase_point_jackknife.csv",
+      "role": "Tables and numerical results"
+    },
+    {
+      "label": "Phase window multiverse",
+      "path": "figures/phase_window_multiverse.csv",
+      "role": "Tables and numerical results"
+    },
+    {
+      "label": "Hatp11b sensitivity audit",
+      "path": "figures/hatp11b_sensitivity_audit.png",
+      "role": "Figures"
+    },
+    {
+      "label": "Hatp11b helium escape",
+      "path": "figures/hatp11b_helium_escape.png",
+      "role": "Figures"
+    }
+  ]
+}
