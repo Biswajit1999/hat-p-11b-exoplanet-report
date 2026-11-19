@@ -23,6 +23,13 @@ presenting the two as the same thing.
 
 ## Research evidence and downloads
 
+
+- [Download the machine-readable table profiles](evidence/table-profiles.json) for 5 archived tables. Open `table-evidence.html` from the checkout for the coverage chart.
+- Start with [Sensitivity summary](figures/sensitivity_summary.csv), [Summary statistics](figures/summary_statistics.csv), [Phase point jackknife](figures/phase_point_jackknife.csv).
+- [View Hatp11b sensitivity audit](figures/hatp11b_sensitivity_audit.png).
+
+To rebuild the table profiles after rebuilding the evidence inventory, run `python scripts/profile_evidence_tables.py` followed by `python scripts/render_table_profiles.py`.
+
 [Open the evidence browser](https://biswajit1999.github.io/hat-p-11b-exoplanet-report/evidence.html) for 10 selected files, including [`sensitivity_summary.csv`](figures/sensitivity_summary.csv). Each file has a download link and SHA-256 digest.
 
 Rebuild the inventory and browser with `python scripts/evidence_catalog.py` and `python scripts/render_evidence_page.py`.
