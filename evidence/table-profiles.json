@@ -1,0 +1,281 @@
+{
+  "schema": 1,
+  "project": "HAT-P-11b — Exoplanet Atmosphere Report",
+  "tables": [
+    {
+      "path": "data/zenodo_manifest.csv",
+      "label": "Zenodo manifest",
+      "role": "Data and provenance",
+      "rows": 2,
+      "width_mismatches": 0,
+      "columns": [
+        {
+          "name": "record_doi",
+          "blank": 0,
+          "text": 2,
+          "finite": 0,
+          "nonfinite": 0
+        },
+        {
+          "name": "archive_name",
+          "blank": 0,
+          "text": 2,
+          "finite": 0,
+          "nonfinite": 0
+        },
+        {
+          "name": "archive_md5",
+          "blank": 0,
+          "text": 2,
+          "finite": 0,
+          "nonfinite": 0
+        },
+        {
+          "name": "archive_entry",
+          "blank": 0,
+          "text": 2,
+          "finite": 0,
+          "nonfinite": 0
+        },
+        {
+          "name": "local_path",
+          "blank": 0,
+          "text": 2,
+          "finite": 0,
+          "nonfinite": 0
+        },
+        {
+          "name": "archive_size_bytes",
+          "blank": 0,
+          "text": 0,
+          "finite": 2,
+          "nonfinite": 0,
+          "minimum": 1122.0,
+          "maximum": 9920.0
+        },
+        {
+          "name": "archive_md5_member",
+          "blank": 0,
+          "text": 2,
+          "finite": 0,
+          "nonfinite": 0
+        },
+        {
+          "name": "canonical_lf_sha256",
+          "blank": 0,
+          "text": 2,
+          "finite": 0,
+          "nonfinite": 0
+        }
+      ]
+    },
+    {
+      "path": "figures/sensitivity_summary.csv",
+      "label": "Sensitivity summary",
+      "role": "Tables and numerical results",
+      "rows": 9,
+      "width_mismatches": 0,
+      "columns": [
+        {
+          "name": "quantity",
+          "blank": 0,
+          "text": 9,
+          "finite": 0,
+          "nonfinite": 0
+        },
+        {
+          "name": "value",
+          "blank": 0,
+          "text": 1,
+          "finite": 8,
+          "nonfinite": 0
+        },
+        {
+          "name": "interpretation",
+          "blank": 0,
+          "text": 9,
+          "finite": 0,
+          "nonfinite": 0
+        }
+      ]
+    },
+    {
+      "path": "figures/summary_statistics.csv",
+      "label": "Summary statistics",
+      "role": "Tables and numerical results",
+      "rows": 7,
+      "width_mismatches": 0,
+      "columns": [
+        {
+          "name": "quantity",
+          "blank": 0,
+          "text": 7,
+          "finite": 0,
+          "nonfinite": 0
+        },
+        {
+          "name": "value",
+          "blank": 0,
+          "text": 4,
+          "finite": 3,
+          "nonfinite": 0
+        },
+        {
+          "name": "unit",
+          "blank": 0,
+          "text": 7,
+          "finite": 0,
+          "nonfinite": 0
+        }
+      ]
+    },
+    {
+      "path": "figures/phase_point_jackknife.csv",
+      "label": "Phase point jackknife",
+      "role": "Tables and numerical results",
+      "rows": 16,
+      "width_mismatches": 0,
+      "columns": [
+        {
+          "name": "omitted_index",
+          "blank": 0,
+          "text": 0,
+          "finite": 16,
+          "nonfinite": 0,
+          "minimum": 0.0,
+          "maximum": 17.0
+        },
+        {
+          "name": "omitted_phase",
+          "blank": 0,
+          "text": 0,
+          "finite": 16,
+          "nonfinite": 0,
+          "minimum": -0.041946389761,
+          "maximum": 0.033738227481
+        },
+        {
+          "name": "omitted_group",
+          "blank": 0,
+          "text": 16,
+          "finite": 0,
+          "nonfinite": 0
+        },
+        {
+          "name": "depth_percent",
+          "blank": 0,
+          "text": 0,
+          "finite": 16,
+          "nonfinite": 0,
+          "minimum": 0.7474237394138772,
+          "maximum": 1.0031758453531658
+        },
+        {
+          "name": "formal_error_percent",
+          "blank": 0,
+          "text": 0,
+          "finite": 16,
+          "nonfinite": 0,
+          "minimum": 0.07052411269631201,
+          "maximum": 0.07499298954696244
+        },
+        {
+          "name": "formal_snr",
+          "blank": 0,
+          "text": 0,
+          "finite": 16,
+          "nonfinite": 0,
+          "minimum": 10.412028250249714,
+          "maximum": 13.739025496810946
+        }
+      ]
+    },
+    {
+      "path": "figures/phase_window_multiverse.csv",
+      "label": "Phase window multiverse",
+      "role": "Tables and numerical results",
+      "rows": 74,
+      "width_mismatches": 0,
+      "columns": [
+        {
+          "name": "in_transit_half_width_phase",
+          "blank": 0,
+          "text": 0,
+          "finite": 74,
+          "nonfinite": 0,
+          "minimum": 0.012,
+          "maximum": 0.028
+        },
+        {
+          "name": "out_of_transit_minimum_abs_phase",
+          "blank": 0,
+          "text": 0,
+          "finite": 74,
+          "nonfinite": 0,
+          "minimum": 0.024,
+          "maximum": 0.032
+        },
+        {
+          "name": "weighting",
+          "blank": 0,
+          "text": 74,
+          "finite": 0,
+          "nonfinite": 0
+        },
+        {
+          "name": "baseline_side",
+          "blank": 0,
+          "text": 74,
+          "finite": 0,
+          "nonfinite": 0
+        },
+        {
+          "name": "n_in",
+          "blank": 0,
+          "text": 0,
+          "finite": 74,
+          "nonfinite": 0,
+          "minimum": 6.0,
+          "maximum": 12.0
+        },
+        {
+          "name": "n_out",
+          "blank": 0,
+          "text": 0,
+          "finite": 74,
+          "nonfinite": 0,
+          "minimum": 2.0,
+          "maximum": 8.0
+        },
+        {
+          "name": "depth_percent",
+          "blank": 0,
+          "text": 0,
+          "finite": 74,
+          "nonfinite": 0,
+          "minimum": 0.5109005357416652,
+          "maximum": 1.1597569868666557
+        },
+        {
+          "name": "formal_error_percent",
+          "blank": 0,
+          "text": 0,
+          "finite": 74,
+          "nonfinite": 0,
+          "minimum": 0.06754490953535786,
+          "maximum": 0.14329732046383714
+        },
+        {
+          "name": "formal_snr",
+          "blank": 0,
+          "text": 0,
+          "finite": 74,
+          "nonfinite": 0,
+          "minimum": 3.6394746439035037,
+          "maximum": 14.060657375322824
+        }
+      ]
+    }
+  ],
+  "excluded": []
+}
