@@ -150,7 +150,7 @@ footer a:hover { color: var(--accent); }
 .callout { background: var(--accent-soft); border-left: 3px solid var(--accent); padding: 1rem 1.2rem; border-radius: 6px; font-size: .93rem; }
 .hero-banner { margin: 1.5rem 0 0; border-radius: 12px; overflow: hidden; border: 1px solid var(--line); }
 .hero-banner img { width: 100%; height: auto; display: block; }
-.ai-credit { color: var(--muted); font-size: .72rem; font-style: italic; margin: .5rem 0 0; }
+
 </style>
   <!-- Search discovery metadata: maintained by the portfolio indexing workflow. -->
   <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
@@ -218,10 +218,7 @@ footer a:hover { color: var(--accent); }
     </div>
   </header>
 
-  <div class="hero-banner">
-    <img src="images/hero.png" alt="Artist's concept of HAT-P-11b, a warm Neptune losing helium gas to space">
-  </div>
-  <p class="ai-credit">AI-generated artist's concept of HAT-P-11b — not a real photograph. All data and figures in this report come from actual CARMENES observations (see below).</p>
+  <p class="muted"><a href="figures/hatp11b_helium_escape.png">View the quantitative observational-analysis diagnostic</a>.</p>
 
   <main id="main">
 
@@ -245,10 +242,7 @@ footer a:hover { color: var(--accent); }
     <h2>Why helium at 10830 Å reveals an escaping atmosphere</h2>
     <p>The metastable helium triplet near 10830 Å (infrared) is populated in the extended, heated upper atmospheres of close-in exoplanets exposed to strong stellar UV/X-ray flux. Unlike hydrogen Lyman-alpha, this line is observable from the ground and is not scattered/absorbed by the interstellar medium, making it a clean tracer of atmospheric outflow. If a planet's upper atmosphere is escaping into a comet-like tail of neutral helium, that gas absorbs a small amount of extra starlight specifically during transit, at exactly this wavelength — deeper and longer than the planet's solid transit alone.</p>
     <p>Allart et al. (2018) used this technique to make the first spectrally resolved detection of helium escape from an exoplanet, observing HAT-P-11b with the CARMENES spectrograph on the 3.5 m telescope at Calar Alto across two transits. The figures below work directly from their published data files.</p>
-    <div class="figure">
-      <img src="images/3d-render.png" alt="Close-up 3D-rendered concept of HAT-P-11b's escaping helium atmosphere">
-      <p class="ai-credit">AI-generated 3D-render-style concept of the extended, escaping helium envelope implied by the real absorption signal above — not an actual image of the planet.</p>
-    </div>
+    
   </section>
 
   <section id="sensitivity">
@@ -280,10 +274,7 @@ footer a:hover { color: var(--accent); }
   <section>
     <h2>Data and method notes</h2>
     <p>Both renamed inputs match their exact Zenodo archive members after canonical newline normalization. The <a href="data/zenodo_manifest.csv">manifest</a> records the archive receipt, exact member paths, sizes, MD5, and SHA-256 values. The line profile combines only two transit nights per bin and remains descriptive. Formal S/N values assume independent phase-folded points and are not molecular-detection significances.</p>
-    <div class="figure">
-      <img src="images/instrument.png" alt="AI-generated illustration of the CARMENES spectrograph and the 3.5 m telescope at Calar Alto">
-      <p class="ai-credit">AI-generated illustration of the CARMENES spectrograph at Calar Alto Observatory, which took the real helium-line data used in this report. Not an official observatory photograph — see <a href="https://carmenes.caha.es/">carmenes.caha.es</a> for real imagery.</p>
-    </div>
+    <p class="muted">Official facility information: <a href="https://carmenes.caha.es/">carmenes.caha.es</a>.</p>
   </section>
 
 
