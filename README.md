@@ -7,11 +7,7 @@
 
 
 
-<p align="center">
-  <img src="images/thumbnail.png" alt="Artist's concept of HAT-P-11b" width="360">
-</p>
-
-<p align="center"><em>AI-generated artist's concept — not a real photograph. See the report for actual CARMENES data.</em></p>
+**Analysis figure:** [Quantitative observational-analysis diagnostic](figures/hatp11b_helium_escape.png).
 
 A warm Neptune around an active K-dwarf, with a spectrally resolved
 detection of escaping helium gas in its published record. This repo
