@@ -1,0 +1,282 @@
+{
+  "inputBlobs": [
+    "bb47d90909ddc94ae16d689afc8609052f67c6ad"
+  ],
+  "checks": [
+    "104 finite six-column rows",
+    "positive uncertainty",
+    "fixed common interpolation support"
+  ],
+  "scenarios": [
+    {
+      "lo": 10830,
+      "hi": 10834.5,
+      "rho": 0,
+      "slope": false,
+      "n": 79,
+      "relativeShiftAngstrom": 0,
+      "nativeScale": 0.9194210780685984,
+      "chi2": 22.102128765896932,
+      "profileInterval": [
+        -0.02,
+        0.02
+      ],
+      "deltaVsZero": 0
+    },
+    {
+      "lo": 10830,
+      "hi": 10834.5,
+      "rho": 0,
+      "slope": true,
+      "n": 79,
+      "relativeShiftAngstrom": 0,
+      "nativeScale": 0.8939870401230602,
+      "chi2": 21.476373138710702,
+      "profileInterval": [
+        -0.03,
+        0.02
+      ],
+      "deltaVsZero": 0
+    },
+    {
+      "lo": 10830,
+      "hi": 10834.5,
+      "rho": 0.3,
+      "slope": false,
+      "n": 79,
+      "relativeShiftAngstrom": 0,
+      "nativeScale": 0.9224241761925055,
+      "chi2": 18.626682189047617,
+      "profileInterval": [
+        -0.03,
+        0.03
+      ],
+      "deltaVsZero": 0
+    },
+    {
+      "lo": 10830,
+      "hi": 10834.5,
+      "rho": 0.3,
+      "slope": true,
+      "n": 79,
+      "relativeShiftAngstrom": 0,
+      "nativeScale": 0.9012999590812595,
+      "chi2": 18.376878209755073,
+      "profileInterval": [
+        -0.04,
+        0.03
+      ],
+      "deltaVsZero": 0
+    },
+    {
+      "lo": 10830,
+      "hi": 10834.5,
+      "rho": 0.6,
+      "slope": false,
+      "n": 79,
+      "relativeShiftAngstrom": 0,
+      "nativeScale": 0.9295757273800898,
+      "chi2": 24.32840162148777,
+      "profileInterval": [
+        -0.05,
+        0.05
+      ],
+      "deltaVsZero": 0
+    },
+    {
+      "lo": 10830,
+      "hi": 10834.5,
+      "rho": 0.6,
+      "slope": true,
+      "n": 79,
+      "relativeShiftAngstrom": 0,
+      "nativeScale": 0.9179840924658471,
+      "chi2": 24.284150538189234,
+      "profileInterval": [
+        -0.05,
+        0.05
+      ],
+      "deltaVsZero": 0
+    },
+    {
+      "lo": 10830.5,
+      "hi": 10834,
+      "rho": 0,
+      "slope": false,
+      "n": 61,
+      "relativeShiftAngstrom": 0,
+      "nativeScale": 0.9100381876761392,
+      "chi2": 15.160961486171292,
+      "profileInterval": [
+        -0.02,
+        0.02
+      ],
+      "deltaVsZero": 0
+    },
+    {
+      "lo": 10830.5,
+      "hi": 10834,
+      "rho": 0,
+      "slope": true,
+      "n": 61,
+      "relativeShiftAngstrom": 0,
+      "nativeScale": 0.9298789701095648,
+      "chi2": 15.058502275496782,
+      "profileInterval": [
+        -0.02,
+        0.03
+      ],
+      "deltaVsZero": 0
+    },
+    {
+      "lo": 10830.5,
+      "hi": 10834,
+      "rho": 0.3,
+      "slope": false,
+      "n": 61,
+      "relativeShiftAngstrom": 0,
+      "nativeScale": 0.9133114716903743,
+      "chi2": 13.802568902219004,
+      "profileInterval": [
+        -0.03,
+        0.03
+      ],
+      "deltaVsZero": 0
+    },
+    {
+      "lo": 10830.5,
+      "hi": 10834,
+      "rho": 0.3,
+      "slope": true,
+      "n": 61,
+      "relativeShiftAngstrom": 0,
+      "nativeScale": 0.9219702788835369,
+      "chi2": 13.790718935954539,
+      "profileInterval": [
+        -0.04,
+        0.04
+      ],
+      "deltaVsZero": 0
+    },
+    {
+      "lo": 10830.5,
+      "hi": 10834,
+      "rho": 0.6,
+      "slope": false,
+      "n": 61,
+      "relativeShiftAngstrom": 0,
+      "nativeScale": 0.9216853118955843,
+      "chi2": 19.418515507288273,
+      "profileInterval": [
+        -0.05,
+        0.05
+      ],
+      "deltaVsZero": 0
+    },
+    {
+      "lo": 10830.5,
+      "hi": 10834,
+      "rho": 0.6,
+      "slope": true,
+      "n": 61,
+      "relativeShiftAngstrom": 0,
+      "nativeScale": 0.9096137468455939,
+      "chi2": 19.40321394787316,
+      "profileInterval": [
+        -0.06,
+        0.05
+      ],
+      "deltaVsZero": 0
+    },
+    {
+      "lo": 10830.5,
+      "hi": 10835,
+      "rho": 0,
+      "slope": false,
+      "n": 71,
+      "relativeShiftAngstrom": 0,
+      "nativeScale": 0.9029952633229305,
+      "chi2": 20.449944895931935,
+      "profileInterval": [
+        -0.02,
+        0.02
+      ],
+      "deltaVsZero": 0
+    },
+    {
+      "lo": 10830.5,
+      "hi": 10835,
+      "rho": 0,
+      "slope": true,
+      "n": 71,
+      "relativeShiftAngstrom": 0,
+      "nativeScale": 0.9035661826950638,
+      "chi2": 20.449376718056598,
+      "profileInterval": [
+        -0.02,
+        0.03
+      ],
+      "deltaVsZero": 0
+    },
+    {
+      "lo": 10830.5,
+      "hi": 10835,
+      "rho": 0.3,
+      "slope": false,
+      "n": 71,
+      "relativeShiftAngstrom": 0,
+      "nativeScale": 0.9090430059417796,
+      "chi2": 17.3057386760593,
+      "profileInterval": [
+        -0.03,
+        0.03
+      ],
+      "deltaVsZero": 0
+    },
+    {
+      "lo": 10830.5,
+      "hi": 10835,
+      "rho": 0.3,
+      "slope": true,
+      "n": 71,
+      "relativeShiftAngstrom": 0,
+      "nativeScale": 0.9095784202176008,
+      "chi2": 17.305447715460453,
+      "profileInterval": [
+        -0.03,
+        0.04
+      ],
+      "deltaVsZero": 0
+    },
+    {
+      "lo": 10830.5,
+      "hi": 10835,
+      "rho": 0.6,
+      "slope": false,
+      "n": 71,
+      "relativeShiftAngstrom": 0,
+      "nativeScale": 0.9232658334089312,
+      "chi2": 22.374630173241826,
+      "profileInterval": [
+        -0.05,
+        0.05
+      ],
+      "deltaVsZero": 0
+    },
+    {
+      "lo": 10830.5,
+      "hi": 10835,
+      "rho": 0.6,
+      "slope": true,
+      "n": 71,
+      "relativeShiftAngstrom": 0,
+      "nativeScale": 0.9234747370612472,
+      "chi2": 22.37460370914014,
+      "profileInterval": [
+        -0.05,
+        0.05
+      ],
+      "deltaVsZero": 0
+    }
+  ]
+}
